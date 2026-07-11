@@ -1,0 +1,354 @@
+/* user/css/background.css */
+.background {
+
+    position:fixed;
+
+    width:100vw;
+
+    height:100vh;
+
+    overflow:hidden;
+
+}
+
+.background {
+
+    position:fixed;
+
+    inset:0;
+
+    overflow:hidden;
+
+    z-index:-1;
+
+    background:
+
+    radial-gradient(
+    circle at top,
+    #162f52,
+    #05070d 55%
+    );
+
+
+}
+
+
+
+
+.light {
+
+    position:absolute;
+
+    border-radius:50%;
+
+    filter:blur(90px);
+
+    opacity:.45;
+
+    animation:
+    floatingLight 18s infinite alternate ease-in-out;
+
+}
+
+
+
+
+
+
+.light-one {
+
+    width:450px;
+
+    height:450px;
+
+    background:#d4af37;
+
+    top:-150px;
+
+    right:-120px;
+
+}
+
+
+
+
+
+.light-two {
+
+    width:350px;
+
+    height:350px;
+
+    background:#164b85;
+
+    bottom:-100px;
+
+    left:-100px;
+
+    animation-delay:4s;
+
+}
+
+
+
+
+
+
+
+.light-three {
+
+    width:250px;
+
+    height:250px;
+
+    background:#806515;
+
+    top:40%;
+
+    left:40%;
+
+    animation-delay:8s;
+
+}
+
+
+
+
+
+
+
+
+
+.wave {
+
+    position:absolute;
+
+    width:900px;
+
+    height:900px;
+
+    border-radius:45%;
+
+    border:1px solid rgba(212,175,55,.12);
+
+    left:50%;
+
+    top:50%;
+
+    transform:translate(-50%,-50%);
+
+    animation:
+
+    rotateWave 35s linear infinite;
+
+}
+
+
+
+
+
+.wave-one {
+
+    width:700px;
+
+    height:700px;
+
+}
+
+
+
+
+
+.wave-two {
+
+    width:1100px;
+
+    height:1100px;
+
+    animation-direction:reverse;
+
+    animation-duration:50s;
+
+}
+
+
+
+
+
+
+
+
+
+@keyframes floatingLight {
+
+
+0% {
+
+transform:translate(0,0) scale(1);
+
+}
+
+
+50% {
+
+transform:translate(60px,-40px) scale(1.15);
+
+}
+
+
+100% {
+
+transform:translate(-40px,70px) scale(.9);
+
+}
+
+
+}
+
+
+
+
+
+
+
+
+@keyframes rotateWave {
+
+
+from {
+
+transform:
+
+translate(-50%,-50%)
+rotate(0deg);
+
+}
+
+
+to {
+
+transform:
+
+translate(-50%,-50%)
+rotate(360deg);
+
+}
+
+
+}
+
+
+
+
+
+
+
+
+
+@media(max-width:600px){
+
+
+.light-one {
+
+width:300px;
+
+height:300px;
+
+}
+
+
+.light-two {
+
+width:250px;
+
+height:250px;
+
+}
+
+
+.wave-two {
+
+width:700px;
+
+height:700px;
+
+}
+
+
+}
+.sound-particle {
+
+
+    position:absolute;
+
+
+    width:4px;
+
+
+    height:4px;
+
+
+    background:#d4af37;
+
+
+    border-radius:50%;
+
+
+    opacity:.4;
+
+
+    animation:
+
+    particleMove 12s infinite ease-in-out;
+
+
+}
+
+
+
+@keyframes particleMove {
+
+
+0% {
+
+transform:
+
+translateY(0)
+scale(1);
+
+
+opacity:.2;
+
+}
+
+
+
+50% {
+
+transform:
+
+translateY(-80px)
+scale(2);
+
+
+opacity:.8;
+
+}
+
+
+
+100% {
+
+transform:
+
+translateY(0)
+scale(1);
+
+
+opacity:.2;
+
+}
+
+
+
+}

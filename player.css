@@ -1,0 +1,115 @@
+.music-player {
+
+    position:fixed;
+
+    bottom:25px;
+
+    left:20px;
+
+    right:20px;
+
+    width:auto;
+
+    height:85px;
+
+    transform:translateY(150%);
+
+    opacity:0;
+
+    visibility:hidden;
+
+    z-index:9999;
+
+}
+.music-player.show {
+
+    transform:translateY(0);
+
+    opacity:1;
+
+    visibility:visible;
+
+}
+
+
+
+.player-cover {
+
+
+    width:55px;
+
+    height:55px;
+
+    border-radius:18px;
+
+
+    flex-shrink:0;
+
+
+    background:linear-gradient(
+    135deg,
+    #d4af37,
+    #10294a
+    );
+
+}
+
+
+
+.player-text {
+
+    flex:1;
+
+    overflow:hidden;
+
+}
+
+
+
+.player-text h4 {
+
+    white-space:nowrap;
+
+    overflow:hidden;
+
+    text-overflow:ellipsis;
+
+}
+
+
+
+.player-text p {
+
+    color:#aaa;
+
+    font-size:13px;
+
+}
+
+
+
+.music-player button {
+
+    width:42px;
+
+    height:42px;
+
+    border-radius:50%;
+
+    border:none;
+
+    background:rgba(255,255,255,.12);
+
+    color:white;
+
+}
+
+
+
+.main-play {
+
+    background:#d4af37 !important;
+
+    color:#111 !important;
+
+}

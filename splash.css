@@ -1,0 +1,326 @@
+/* user/css/splash.css */
+
+
+.splash {
+
+    position:fixed;
+
+    inset:0;
+
+
+    z-index:9999;
+
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+
+    background:
+
+    radial-gradient(
+    circle at center,
+    rgba(212,175,55,.25),
+    transparent 35%
+    ),
+
+    linear-gradient(
+    135deg,
+    #05070d,
+    #10294a
+    );
+
+
+    transition:
+
+    opacity 1s ease,
+    visibility 1s ease;
+
+
+}
+
+
+
+
+
+.splash.hide {
+
+
+    opacity:0;
+
+
+    visibility:hidden;
+
+
+    pointer-events:none;
+
+
+}
+
+
+
+
+
+
+
+.logo-ring {
+
+
+    width:180px;
+
+    height:180px;
+
+
+    border-radius:50%;
+
+
+    border:
+
+    2px solid rgba(212,175,55,.6);
+
+
+    display:flex;
+
+
+    justify-content:center;
+
+
+    align-items:center;
+
+
+    position:relative;
+
+
+    animation:
+
+    rotateLogo 8s linear infinite;
+
+}
+
+
+
+
+.logo-ring::before {
+
+
+    content:"";
+
+
+    position:absolute;
+
+
+    inset:15px;
+
+
+    border-radius:50%;
+
+
+    border:
+
+    1px solid rgba(255,255,255,.25);
+
+
+}
+
+
+
+
+
+.logo-note {
+
+
+    width:45px;
+
+    height:70px;
+
+
+    border-right:
+
+    7px solid #d4af37;
+
+
+    border-radius:50%;
+
+
+    position:relative;
+
+
+}
+
+
+
+.logo-note::after {
+
+
+    content:"";
+
+
+    position:absolute;
+
+
+    bottom:0;
+
+
+    right:-15px;
+
+
+    width:18px;
+
+
+    height:18px;
+
+
+    background:#d4af37;
+
+
+    border-radius:50%;
+
+
+}
+
+
+
+
+
+
+
+
+
+.splash h1 {
+
+
+    margin-top:35px;
+
+
+    font-size:42px;
+
+
+    font-weight:800;
+
+
+    background:
+
+    linear-gradient(
+    90deg,
+    #d4af37,
+    white
+    );
+
+
+    -webkit-background-clip:text;
+
+
+    color:transparent;
+
+
+    animation:
+
+    titleShow 2s ease forwards;
+
+
+}
+
+
+
+.splash p {
+
+
+    margin-top:10px;
+
+
+    color:
+
+    rgba(255,255,255,.7);
+
+
+    font-size:17px;
+
+
+}
+
+
+
+
+
+
+
+
+@keyframes rotateLogo {
+
+
+from {
+
+transform:rotate(0deg);
+
+}
+
+
+to {
+
+transform:rotate(360deg);
+
+}
+
+
+}
+
+
+
+
+
+
+
+
+@keyframes titleShow {
+
+
+from {
+
+opacity:0;
+
+transform:translateY(30px);
+
+}
+
+
+to {
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+
+}
+
+
+
+
+
+
+
+@media(max-width:600px){
+
+
+.logo-ring {
+
+width:150px;
+
+height:150px;
+
+}
+
+
+.splash h1 {
+
+font-size:32px;
+
+}
+
+
+}

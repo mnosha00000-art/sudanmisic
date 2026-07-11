@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+<link rel="stylesheet" href="css/sidebar.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sudan Music</title>
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+
+<link rel="stylesheet" href="css/background.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/player.css">
+<link rel="stylesheet" href="css/splash.css">
+
+
+</head>
+
+
+<body>
+
+
+<!-- Animated Background -->
+
+<div class="background">
+
+<div class="light light-one"></div>
+<div class="light light-two"></div>
+<div class="light light-three"></div>
+
+
+<div class="wave wave-one"></div>
+<div class="wave wave-two"></div>
+
+
+</div>
+
+
+
+
+
+<!-- Splash -->
+
+<div class="splash" id="splash">
+
+
+<div class="logo-ring">
+
+<div class="logo-note"></div>
+
+</div>
+
+
+<h1>
+Sudan Music
+</h1>
+
+
+<p>
+صوت السودان
+</p>
+
+
+</div>
+
+
+
+
+
+
+
+<!-- Main App -->
+
+<main class="app">
+
+
+
+<header class="hero">
+
+
+<div class="brand">
+
+
+<h1>
+Sudan Music
+</h1>
+
+
+<p>
+المكتبة الموسيقية السودانية
+</p>
+
+
+</div>
+
+
+
+<button class="search-button">
+
+<i class="fa-solid fa-magnifying-glass"></i>
+
+</button>
+
+
+</header>
+
+
+
+
+
+
+
+
+<section class="search-panel">
+
+
+<input 
+type="search"
+placeholder="ابحث عن فنان أو أغنية">
+
+
+</section>
+
+<section class="featured-artist">
+
+    <div class="featured-overlay"></div>
+
+    <div class="featured-content">
+
+        <span class="featured-badge">
+            الفنان المميز
+        </span>
+
+        <h2 id="featuredArtistName">
+            محمد وردي
+        </h2>
+
+        <p id="featuredArtistBio">يُعد أحد أبرز عمالقة الموسيقى والغناء في السودان وإفريقيا. لُقب بـ "فنان إفريقيا الأول"
+        </p>
+
+        <div class="featured-buttons">
+
+            <a href="artist-details.html" class="btn-primary">
+
+                <i class="fa-solid fa-music"></i>
+
+                استعراض الأغاني
+
+            </a>
+
+            <button class="btn-secondary">
+
+                <i class="fa-solid fa-play"></i>
+
+                تشغيل
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<button class="menu-toggle" id="menuToggle">
+
+    <i class="fa-solid fa-bars"></i>
+
+</button>
+
+
+
+<section class="section">
+
+    <div class="section-head">
+
+        <h2>الفنانون</h2>
+
+        <a href="artists.html">عرض الكل</a>
+
+    </div>
+
+    <div class="artists-showcase">
+
+        <a class="artist-card-large" href="artist-details.html">
+
+            <img src="assets/images/artists/wardi.jpg" alt=" محمود عبدالعزيز">
+
+            <div class="artist-info">
+
+                <h3> محمود عبدالعزيز</h3>
+
+                <span>جميع الأغاني</span>
+
+            </div>
+
+        </a>
+
+        <a class="artist-card-large" href="artist-details.html">
+
+            <img src="assets/images/artists/amin.jpg" alt="محمد الأمين">
+
+            <div class="artist-info">
+
+                <h3>محمد الأمين</h3>
+
+                <span>جميع الأغاني</span>
+
+            </div>
+
+        </a>
+
+        <a class="artist-card-large" href="artist-details.html">
+
+            <img src="assets/images/artists/osman.jpg" alt="عثمان حسين">
+
+            <div class="artist-info">
+
+                <h3>عثمان حسين</h3>
+
+                <span>جميع الأغاني</span>
+
+            </div>
+
+        </a>
+
+    </div>
+
+</section>
+
+
+
+<section class="section">
+
+
+<div class="section-head">
+
+
+<h2>
+أحدث الأغاني
+</h2>
+
+
+</div>
+
+
+
+
+
+<div class="song-list">
+
+
+
+<div class="song-card">
+
+
+<div class="cover"></div>
+
+
+<div class="song-info">
+
+
+<h3>
+اسم الأغنية
+</h3>
+
+
+<p>
+اسم الفنان
+</p>
+
+
+</div>
+
+
+
+<button class="play-song">
+
+<i class="fa-solid fa-play"></i>
+
+</button>
+
+
+
+<button>
+
+<i class="fa-solid fa-download"></i>
+
+</button>
+
+
+</div>
+
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+</main>
+
+
+
+
+
+
+
+
+
+<!-- Floating Player -->
+
+
+<div class="music-player" id="musicPlayer">
+
+
+<div class="player-cover"></div>
+
+
+<div class="player-text">
+
+<h4>
+لا توجد أغنية
+</h4>
+
+<p>
+اختر أغنية للبدء
+</p>
+
+</div>
+
+
+
+<button>
+
+<i class="fa-solid fa-backward"></i>
+
+</button>
+
+
+
+<button class="main-play">
+
+<i class="fa-solid fa-play"></i>
+
+</button>
+
+
+
+<button>
+
+<i class="fa-solid fa-forward"></i>
+
+</button>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- Navigation -->
+
+
+<nav class="navigation">
+
+
+<a href="index.html" class="active">
+
+<i class="fa-solid fa-house"></i>
+
+<span>
+الرئيسية
+</span>
+
+</a>
+
+
+
+<a href="artists.html">
+
+<i class="fa-solid fa-microphone"></i>
+
+<span>
+الفنانون
+</span>
+
+</a>
+
+
+
+<a href="search.html">
+
+<i class="fa-solid fa-search"></i>
+
+<span>
+البحث
+</span>
+
+</a>
+
+
+
+<a href="favorites.html">
+
+<i class="fa-solid fa-heart"></i>
+
+<span>
+المفضلة
+</span>
+
+</a>
+
+
+</nav>
+
+
+<!-- Sidebar Overlay -->
+
+<div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+<!-- Sidebar -->
+
+<aside class="sidebar" id="sidebar">
+
+    <div class="sidebar-header">
+
+        <div class="sidebar-logo">
+
+            <h2>Sudan Music</h2>
+
+            <span>مكتبة الأغنية السودانية</span>
+
+        </div>
+
+        <button class="sidebar-close" id="sidebarClose">
+
+            <i class="fa-solid fa-xmark"></i>
+
+        </button>
+
+    </div>
+
+    <nav class="sidebar-nav">
+
+        <a href="index.html">
+
+            <i class="fa-solid fa-house"></i>
+
+            <span>الرئيسية</span>
+
+        </a>
+
+        <a href="artists.html">
+
+            <i class="fa-solid fa-microphone"></i>
+
+            <span>الفنانون</span>
+
+        </a>
+
+        <a href="search.html">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <span>البحث</span>
+
+        </a>
+
+        <a href="favorites.html">
+
+            <i class="fa-solid fa-heart"></i>
+
+            <span>المفضلة</span>
+
+        </a>
+
+        <a href="#">
+
+            <i class="fa-solid fa-music"></i>
+
+            <span>أحدث الأغاني</span>
+
+        </a>
+
+        <a href="#">
+
+            <i class="fa-solid fa-download"></i>
+
+            <span>التنزيلات</span>
+
+        </a>
+
+        <a href="contact.html">
+
+            <i class="fa-solid fa-comments"></i>
+
+            <span>تواصل معنا</span>
+
+        </a>
+
+        <a href="settings.html">
+
+            <i class="fa-solid fa-gear"></i>
+
+            <span>الإعدادات</span>
+
+        </a>
+
+    </nav>
+
+</aside>
+
+
+
+
+
+<script src="js/sidebar.js"></script>
+<script src="js/app.js"></script>
+<script src="js/background.js"></script>
+<script src="js/player.js"></script>
+
+
+</body>
+
+</html>
